@@ -1,0 +1,71 @@
+{
+  "linear": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.1
+        },
+        "selection_acc": 0.7514440824058356
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 10.0,
+          "gamma": 0.01
+        },
+        "selection_acc": 0.753609886824212
+      }
+    },
+    "simple": {
+      "NCC": 0.7150597146568313,
+      "51-NN": 0.7389553485233211
+    }
+  },
+  "poly d=3": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.1
+        },
+        "selection_acc": 0.7574360023294384
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 0.1,
+          "gamma": 0.01
+        },
+        "selection_acc": 0.7601073521920563
+      }
+    },
+    "simple": {
+      "NCC": 0.7407599597168716,
+      "51-NN": 0.7598904330175739
+    }
+  },
+  "rbf 1/16 x gamma_scale": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.01
+        },
+        "selection_acc": 0.7606128194672257
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 0.1,
+          "gamma": 0.03
+        },
+        "selection_acc": 0.7612624565673094
+      }
+    },
+    "simple": {
+      "NCC": 0.7346236615174963,
+      "51-NN": 0.7609008724971241
+    }
+  }
+}

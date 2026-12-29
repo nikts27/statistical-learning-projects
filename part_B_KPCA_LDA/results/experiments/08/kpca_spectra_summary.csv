@@ -1,0 +1,7 @@
+kernel,"nonzero components (of the first 2,000)","share of the first 2,000",components for 50%,components for 80%,components for 90%,components for 95%
+linear,2000,0.9999323808870408,4,33,97,206
+poly d=2,2000,0.9726915657029706,13,199,638,1319
+poly d=3,2000,0.9458027153228279,36,522,1265,"> 2,000"
+rbf 0.5 x gamma_ref,2000,0.9320867572725261,26,529,1453,"> 2,000"
+rbf 1 x gamma_ref,2000,0.8514691469396758,136,1511,"> 2,000","> 2,000"
+rbf 2 x gamma_ref,2000,0.7004758878482839,882,"> 2,000","> 2,000","> 2,000"

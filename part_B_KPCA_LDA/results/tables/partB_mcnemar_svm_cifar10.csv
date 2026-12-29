@@ -1,0 +1,8 @@
+model A,model B,difference (pp),only A correct,only B correct,p-value,p-value (Holm)
+"B: rbf, all images, rbf SVM",A: rbf SVM,-0.91,839,930,0.03233960101269656,0.12935840405078625
+"B: rbf, all images, rbf SVM",A: poly SVM,0.19,848,829,0.6602775344941139,0.938302346924232
+"B: rbf, all images, rbf SVM","B: rbf, all images, k-NN",0.23,249,226,0.312767448974744,0.938302346924232
+"B: rbf, all images, rbf SVM","B: rbf, all images, NCC",0.65,245,180,0.0018724146138871102,0.009362073069435551
+"B: rbf, all images, rbf SVM","B: rbf, all images, linear SVM",0.11,68,57,0.3711606948508096,0.938302346924232
+"B: linear, all images, rbf SVM",A: linear SVM,3.17,1069,752,1.140093382892761e-13,7.980653680249327e-13
+"B: linear, all images, rbf SVM","B: linear, all images, k-NN",1.25,606,481,0.00016665633628820139,0.0009999380177292084

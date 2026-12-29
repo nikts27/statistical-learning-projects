@@ -1,0 +1,18 @@
+check,value,threshold,passed
+"projection: block of 2,048 vs block of 777 rows (max relative difference)",5.360114435954761e-16,1e-10,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.0: eigenvalues (max rel. diff.)",1.0453284466648015e-15,1e-08,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.0: projections (max rel. diff.)",2.3250008586295868e-14,1e-06,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.0: NCC predictions that differ (share)",0.0,0.0,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.01: eigenvalues (max rel. diff.)",2.353274864117594e-16,1e-08,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.01: projections (max rel. diff.)",2.4754447477397077e-14,1e-06,True
+"NestedLDA vs OurLDA, m = 100, beta = 0.01: NCC predictions that differ (share)",0.0,0.0,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.0: eigenvalues (max rel. diff.)",2.960645796862754e-16,1e-08,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.0: projections (max rel. diff.)",2.094507279247263e-14,1e-06,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.0: NCC predictions that differ (share)",0.0,0.0,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.01: eigenvalues (max rel. diff.)",1.056304737971241e-15,1e-08,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.01: projections (max rel. diff.)",2.0268759615482365e-14,1e-06,True
+"NestedLDA vs OurLDA, m = 1000, beta = 0.01: NCC predictions that differ (share)",0.0,0.0,True
+"k-NN vote vs scikit-learn predict, k = 1: predictions that differ (share)",0.0,0.002,True
+"k-NN vote vs scikit-learn predict, k = 5: predictions that differ (share)",0.0,0.002,True
+"k-NN vote vs scikit-learn predict, k = 15: predictions that differ (share)",0.0,0.002,True
+"k-NN vote vs scikit-learn predict, k = 51: predictions that differ (share)",0.0,0.002,True

@@ -1,0 +1,30 @@
+{
+  "rbf, all images": {
+    "NCC": {
+      "m": 8000,
+      "beta": 0.01,
+      "classifier": "NCC",
+      "val_acc": 0.5642
+    },
+    "k-NN": {
+      "m": 8000,
+      "beta": 0.0,
+      "classifier": "51-NN",
+      "val_acc": 0.5646
+    }
+  },
+  "rbf, 10k reference": {
+    "NCC": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "NCC",
+      "val_acc": 0.5448
+    },
+    "k-NN": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "51-NN",
+      "val_acc": 0.5554
+    }
+  }
+}

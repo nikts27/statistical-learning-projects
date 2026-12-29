@@ -1,0 +1,16 @@
+model A,model B,difference (pp),only A correct,only B correct,p-value,p-value (Holm)
+"B: rbf, all images, k-NN",A: NCC,28.12,3437,625,0.0,0.0
+"B: rbf, all images, k-NN",A: 1-NN,20.47,2993,946,8.437099995733577e-245,1.1811939994027007e-243
+"B: rbf, all images, k-NN",A: linear SVM,13.47,2092,745,1.2336057206523944e-146,1.6036874368481127e-145
+"B: rbf, all images, k-NN",A: poly SVM,-0.04,883,887,0.9431557637055515,0.9431557637055515
+"B: rbf, all images, k-NN",A: rbf SVM,-1.14,846,960,0.007819789436218715,0.03909894718109357
+"B: rbf, all images, NCC",A: poly SVM,-0.46,799,845,0.2670610183358613,0.5341220366717226
+"B: rbf, all images, NCC",A: rbf SVM,-1.56,807,963,0.00022744623390047892,0.0015921236373033524
+"B: rbf, all images, k-NN","B: rbf, all images, NCC",0.42,339,297,0.10392712673622147,0.3117813802086644
+"B: rbf, all images, k-NN","B: poly, all images, k-NN",1.05,541,436,0.0008680717113705662,0.005208430268223397
+"B: rbf, all images, k-NN","B: linear, all images, k-NN",11.55,1928,773,9.328529293684222e-113,1.1194235152421066e-111
+"B: poly, all images, k-NN","B: linear, all images, k-NN",10.5,1825,775,1.0297212933432783e-96,1.1326934226776062e-95
+"B: rbf, all images, k-NN","B: rbf, 10k reference, k-NN",1.55,681,526,9.061816325263553e-06,9.061816325263552e-05
+"B: rbf, all images, NCC","B: rbf, 10k reference, NCC",1.23,549,426,9.156601791961903e-05,0.0007325281433569523
+"B: poly, all images, k-NN",A: poly SVM,-1.09,817,926,0.009665341548554123,0.03909894718109357
+"B: linear, all images, k-NN",A: linear SVM,1.92,1063,871,1.3832216572650176e-05,0.00012448994915385158

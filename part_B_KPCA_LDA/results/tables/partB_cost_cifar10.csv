@@ -1,0 +1,9 @@
+model,training cost (s),measurement,test accuracy
+A: linear SVM,5827,serial,0.4239
+A: poly SVM,4748,serial,0.559
+A: rbf SVM,6296,serial,0.57
+"B: linear, all images, k-NN",26,"wall time, 4 threads",0.4431
+"B: poly, 10k reference, k-NN",607,serial,0.5358
+"B: rbf, 10k reference, k-NN",599,serial,0.5431
+"B: poly, all images, k-NN",13634,"CPU time, 4 threads",0.5481
+"B: rbf, all images, k-NN",13601,"CPU time, 4 threads",0.5586

@@ -1,0 +1,71 @@
+{
+  "linear, all images": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.01
+        },
+        "selection_acc": 0.407
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 1.0,
+          "gamma": 0.1
+        },
+        "selection_acc": 0.4496
+      }
+    },
+    "simple": {
+      "NCC": 0.4012,
+      "51-NN": 0.4384
+    }
+  },
+  "rbf, 10k reference": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.01
+        },
+        "selection_acc": 0.5496
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 10.0,
+          "gamma": 0.03
+        },
+        "selection_acc": 0.5556
+      }
+    },
+    "simple": {
+      "NCC": 0.5448,
+      "51-NN": 0.5554
+    }
+  },
+  "rbf, all images": {
+    "svm": {
+      "linear SVM": {
+        "params": {
+          "kernel": "linear",
+          "C": 0.1
+        },
+        "selection_acc": 0.5672
+      },
+      "rbf SVM": {
+        "params": {
+          "kernel": "rbf",
+          "C": 0.1,
+          "gamma": 0.03
+        },
+        "selection_acc": 0.5686
+      }
+    },
+    "simple": {
+      "NCC": 0.5628,
+      "51-NN": 0.5646
+    }
+  }
+}

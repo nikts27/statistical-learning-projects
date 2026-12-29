@@ -1,0 +1,60 @@
+{
+  "linear": {
+    "kernel": "linear",
+    "params": {
+      "kernel": "linear"
+    },
+    "NCC": {
+      "m": 2000,
+      "beta": 0.1,
+      "classifier": "NCC",
+      "val_acc": 0.4158
+    },
+    "k-NN": {
+      "m": 500,
+      "beta": 0.1,
+      "classifier": "51-NN",
+      "val_acc": 0.436
+    }
+  },
+  "poly": {
+    "kernel": "poly d=3",
+    "params": {
+      "kernel": "poly",
+      "gamma": 0.005254868417978287,
+      "degree": 3,
+      "coef0": 1.0
+    },
+    "NCC": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "NCC",
+      "val_acc": 0.5356
+    },
+    "k-NN": {
+      "m": 5000,
+      "beta": 0.01,
+      "classifier": "51-NN",
+      "val_acc": 0.541
+    }
+  },
+  "rbf": {
+    "kernel": "rbf 0.5 x gamma_ref",
+    "params": {
+      "kernel": "rbf",
+      "gamma": 0.0026274342089891434
+    },
+    "NCC": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "NCC",
+      "val_acc": 0.5448
+    },
+    "k-NN": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "51-NN",
+      "val_acc": 0.5554
+    }
+  }
+}

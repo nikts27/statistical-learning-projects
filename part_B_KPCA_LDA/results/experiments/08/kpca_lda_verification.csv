@@ -1,0 +1,32 @@
+group,check,value,threshold,passed
+KPCA linear,eigenvalues: max relative difference,2.5906464214800377e-16,1e-08,True
+KPCA linear,projections of new points: max relative difference,3.541406477038931e-15,1e-06,True
+KPCA linear,largest principal angle between the subspaces (rad),1.771798327838667e-14,1e-06,True
+KPCA linear,training points: transform() vs eigendecomposition,4.1419693315516924e-15,1e-08,True
+KPCA poly,eigenvalues: max relative difference,2.336638325511909e-16,1e-08,True
+KPCA poly,projections of new points: max relative difference,2.7664077218418744e-14,1e-06,True
+KPCA poly,largest principal angle between the subspaces (rad),4.024125864463555e-14,1e-06,True
+KPCA poly,training points: transform() vs eigendecomposition,4.916920778339473e-15,1e-08,True
+KPCA rbf,eigenvalues: max relative difference,2.4999450205751616e-16,1e-08,True
+KPCA rbf,projections of new points: max relative difference,1.0368222894101514e-14,1e-06,True
+KPCA rbf,largest principal angle between the subspaces (rad),2.928489539312379e-14,1e-06,True
+KPCA rbf,training points: transform() vs eigendecomposition,4.791902492900158e-15,1e-08,True
+linear KPCA = PCA,eigenvalues / n vs PCA variances: max relative difference,5.439813231658191e-16,1e-08,True
+linear KPCA = PCA,projections of new points: max relative difference,6.971662832312107e-14,1e-06,True
+KPCA properties (rbf),smallest eigenvalue / largest (must be >= 0 up to rounding),2.2277038320766534e-17,1e-10,True
+KPCA properties (rbf),"eigenvalues above 1e-10 x largest (n - 1 = 1,999 expected)",1999.0,,
+KPCA properties (rbf),"|cosine| of the zero-eigenvalue vector with (1, ..., 1)",0.9999999999999998,,
+KPCA properties (rbf),mean of the training projections / their scale,6.887007708038155e-16,1e-10,True
+KPCA properties (rbf),variance of component k vs lambda_k / n: max relative difference,3.255136745540575e-16,1e-10,True
+KPCA properties (rbf),largest covariance between different components / largest variance,1.4116443019827625e-16,1e-10,True
+KPCA properties (rbf),20 components vs first 20 of 100: max relative difference,4.6527840563847395e-15,1e-08,True
+LDA vs scikit-learn,projections of new points (centred): max relative difference,5.35465176381449e-15,1e-06,True
+LDA vs scikit-learn,NCC predictions that differ between the two LDA spaces (share),0.0,0.0,True
+NCC vs scikit-learn,predictions that differ from NearestCentroid (share),0.0,0.0,True
+LDA properties,largest eigenvalue beyond K - 1 = 9 / largest eigenvalue,4.826422595944917e-16,1e-08,True
+LDA properties,within-class scatter in the LDA space vs identity: max difference,1.3322676295501878e-15,1e-08,True
+LDA properties,Fisher ratio of each direction vs its eigenvalue: max relative difference,4.821425424429316e-16,1e-08,True
+LDA properties,S_t instead of S_w: max |mu - lambda / (1 + lambda)|,1.1102230246251565e-16,1e-08,True
+LDA properties,S_t instead of S_w: largest principal angle (rad),2.3095689517653646e-15,1e-06,True
+LDA properties,invariance to Z -> ZA + b: max relative difference of projections,1.4982234708426042e-13,1e-06,True
+LDA properties,invariance to Z -> ZA + b: NCC predictions that differ (share),0.0,0.0,True

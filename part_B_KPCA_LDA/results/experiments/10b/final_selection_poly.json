@@ -1,0 +1,44 @@
+{
+  "poly, all images": {
+    "NCC": {
+      "m": 8000,
+      "beta": 0.01,
+      "classifier": "NCC",
+      "val_acc": 0.5496
+    },
+    "k-NN": {
+      "m": 8000,
+      "beta": 0.01,
+      "classifier": "51-NN",
+      "val_acc": 0.5548
+    }
+  },
+  "poly, 10k reference": {
+    "NCC": {
+      "m": 5000,
+      "beta": 0.0,
+      "classifier": "NCC",
+      "val_acc": 0.5356
+    },
+    "k-NN": {
+      "m": 5000,
+      "beta": 0.01,
+      "classifier": "51-NN",
+      "val_acc": 0.541
+    }
+  },
+  "linear, all images": {
+    "NCC": {
+      "m": 3072,
+      "beta": 0.1,
+      "classifier": "NCC",
+      "val_acc": 0.4158
+    },
+    "k-NN": {
+      "m": 1000,
+      "beta": 1.0,
+      "classifier": "51-NN",
+      "val_acc": 0.4384
+    }
+  }
+}

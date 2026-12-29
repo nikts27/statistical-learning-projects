@@ -1,0 +1,13 @@
+,"poly, n = 10,000, m = 1,600"
+exact_fit_s,160.26332920800007
+lanczos_fit_s,51.19788012800018
+variance_captured,0.9999999930893374
+max_rel_diff_eigenvalues_first_half,2.4376316687391153e-07
+max_rel_diff_eigenvalues,4.726642700569883e-07
+max_relative_residual,0.0003761838661600391
+NCC_val_acc_exact,0.5128
+NCC_val_acc_lanczos,0.5128
+NCC_predictions_that_differ,0.0
+51-NN_val_acc_exact,0.5152
+51-NN_val_acc_lanczos,0.515
+51-NN_predictions_that_differ,0.0002
