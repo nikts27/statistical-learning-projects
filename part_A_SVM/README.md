@@ -2,7 +2,7 @@
 
 [Αρχική σελίδα](../README.md) · [Έκθεση (PDF)](report/SVM_Report.pdf) · [Εργασία Β (KPCA+LDA)](../part_B_KPCA_LDA/README.md)
 
-Έκδοση υποβολής: release [`v1.0-submission`](https://github.com/nikts27/svm-classification-study/releases/tag/v1.0-submission).
+Έκδοση υποβολής: release [`v1.0-submission`](https://github.com/nikts27/statistical-learning-projects/releases/tag/v1.0-submission).
 
 Υποχρεωτική εργασία (Μέρος Α) στο μάθημα «Υπολογιστική Νοημοσύνη – Στατιστική Μάθηση», Α.Π.Θ., 2026.
 
@@ -111,7 +111,7 @@ results/tables/         οι συγκεντρωτικοί πίνακες του 
 results/figures/        τα σχήματα του notebook 07
 ```
 
-Τα αρχεία εξόδου κάθε notebook από τις τελικές εκτελέσεις στο Kaggle (`results/raw/<nb>/`) δεν βρίσκονται στον φάκελο λόγω μεγέθους. Διατίθενται ως `results_raw.zip` στο release [`v1.0-submission`](https://github.com/nikts27/svm-classification-study/releases/tag/v1.0-submission).
+Τα αρχεία εξόδου κάθε notebook από τις τελικές εκτελέσεις στο Kaggle (`results/raw/<nb>/`) δεν βρίσκονται στον φάκελο λόγω μεγέθους. Διατίθενται ως `results_raw.zip` στο release [`v1.0-submission`](https://github.com/nikts27/statistical-learning-projects/releases/tag/v1.0-submission).
 
 Το `results/raw/` περιέχει, ανά notebook, όσα αναφέρει η εισαγωγή του («Παράγει»):
 - μετρήσεις σε CSV (π.χ. `cifar10_01_results.csv`, `{linear,poly,rbf}_final_results.csv`, `fc27_final_results.csv`)·

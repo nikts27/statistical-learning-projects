@@ -19,7 +19,7 @@
 Για να τα κατεβάσετε όλα μαζί: **Code → Download ZIP**, ή
 
 ```bash
-git clone https://github.com/nikts27/svm-classification-study.git
+git clone https://github.com/nikts27/statistical-learning-projects.git
 ```
 
 ## Οι εργασίες με λίγα λόγια
@@ -55,7 +55,7 @@ part_B_KPCA_LDA/        Εργασία Β
 └── results/            πίνακες, σχήματα και αποτελέσματα ανά notebook
 ```
 
-Το release [`v1.0-submission`](https://github.com/nikts27/svm-classification-study/releases/tag/v1.0-submission) περιέχει την Εργασία Α όπως υποβλήθηκε, με την αρχική δομή φακέλων.
+Το release [`v1.0-submission`](https://github.com/nikts27/statistical-learning-projects/releases/tag/v1.0-submission) περιέχει την Εργασία Α όπως υποβλήθηκε, με την αρχική δομή φακέλων.
 
 ## Δεδομένα και άδεια
 
